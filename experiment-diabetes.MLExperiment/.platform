@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLExperiment",
+    "displayName": "experiment-diabetes"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d28ba61e-d34f-96dc-4b51-8a662c5d38f5"
+  }
+}

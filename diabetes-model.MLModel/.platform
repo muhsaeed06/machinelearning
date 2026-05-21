@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLModel",
+    "displayName": "diabetes-model"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "11ad6915-70bd-83bb-4138-42734982bc5e"
+  }
+}
